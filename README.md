@@ -25,7 +25,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/nasserwahbeh/halfdone"><img src="assets/halfdone.jpg" alt="A Halfdone crash report"></a>
 <br><b><a href="https://github.com/nasserwahbeh/halfdone">Halfdone</a></b>
-<br>Crash-tests apps, workflow engines and AI agents on PostgreSQL. Found bugs in Mattermost and Grafana, and reproduced one in LangGraph.
+<br>Crash-tests apps, workflow engines and AI agents on PostgreSQL. Found bugs in Mattermost, Grafana, DBOS and Vercel Workflow, and reproduced one in LangGraph.
 </td>
 </tr>
 <tr>
