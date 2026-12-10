@@ -23,9 +23,9 @@
 <br>A free, open-source crypto market terminal: prices, derivatives, options and quant models.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/nasserwahbeh/halfdone"><img src="assets/halfdone.jpg" alt="A halfdone crash report"></a>
-<br><b><a href="https://github.com/nasserwahbeh/halfdone">halfdone</a></b>
-<br>Crashes your app after every permanent step and checks what a retry leaves behind. Found a bug in Mattermost.
+<a href="https://github.com/nasserwahbeh/halfdone"><img src="assets/halfdone.jpg" alt="A Halfdone crash report"></a>
+<br><b><a href="https://github.com/nasserwahbeh/halfdone">Halfdone</a></b>
+<br>Crash-tests apps, workflow engines and AI agents on PostgreSQL. Found bugs in Mattermost and Grafana, and reproduced one in LangGraph.
 </td>
 </tr>
 <tr>
