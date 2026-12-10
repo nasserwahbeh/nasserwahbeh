@@ -1,10 +1,10 @@
 <a href="https://nasser-wahbeh.vercel.app">
-  <img src="assets/koi.webp" width="100%" alt="Nasser Wahbeh. I build things, then try to break them. Two koi circle in a ring of brushwork.">
+  <img src="assets/banner.webp" width="100%" alt="Nasser Wahbeh. Two koi swimming through brushwork.">
 </a>
 
 <p align="center">
-  Computer engineering at UBC, graduating May 2027. Undergraduate research assistant, simulating how nanoscale wavy surfaces trap light.<br>
-  Open to engineering roles across software and hardware.
+  Computer engineering student at UBC. I like building things across software and hardware, then trying to break them.<br>
+  Open to engineering roles, graduating May 2027.
 </p>
 
 <p align="center">
