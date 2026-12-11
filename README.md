@@ -18,14 +18,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/nasserwahbeh/Halfdone"><img src="assets/halfdone.jpg" alt="A Halfdone crash report"></a>
+<br><b><a href="https://github.com/nasserwahbeh/Halfdone">Halfdone</a></b>
+<br>Crash-tests apps, workflow engines and AI agents on PostgreSQL. Found bugs in Mattermost, Grafana, n8n, DBOS and Vercel Workflow, and reproduced known ones in LangGraph and Hatchet. Vercel opened a fix 34 minutes after my report.
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/nasserwahbeh/alphanatt-terminal"><img src="assets/alphanatt.jpg" alt="AlphaNatt liquidation map"></a>
 <br><b><a href="https://github.com/nasserwahbeh/alphanatt-terminal">AlphaNatt</a></b> · <a href="https://www.alphanatt.com">live</a>
 <br>A free, open-source crypto market terminal: prices, derivatives, options and quant models.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/nasserwahbeh/halfdone"><img src="assets/halfdone.jpg" alt="A Halfdone crash report"></a>
-<br><b><a href="https://github.com/nasserwahbeh/halfdone">Halfdone</a></b>
-<br>Crash-tests apps, workflow engines and AI agents on PostgreSQL. Found bugs in Mattermost, Grafana, n8n, DBOS and Vercel Workflow, and reproduced known ones in LangGraph and Hatchet.
 </td>
 </tr>
 <tr>
